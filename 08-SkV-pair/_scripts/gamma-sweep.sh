@@ -81,7 +81,7 @@ exec srun --ntasks="${#gammas[@]}" --cpus-per-task=1 --cpu-bind=verbose,cores \
             --device "$device" \
             --half-width 5 --half-height 5 --cell-size 0.025 \
             --ms 1e5 --exchange 1e-11 --anisotropy 1e3 \
-            --epsilon 0.3 --damping 0.05 \
+            --epsilon 0.45 --damping 0.05 \
             --skyrmion-position -0.10 0 --vortex-position 0.10 0 \
             --beta 0 --gamma "$gamma" \
             --radius 0.7 --delta 0.7 \
